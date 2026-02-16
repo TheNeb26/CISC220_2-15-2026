@@ -1,3 +1,6 @@
+//Connor James Unruh
+//Used Clion
+
 /*******************************************************************/
 /* Instructions for Coding:                                      */
 /* 1. I am assuming you've got CLion downloaded and you have a new */
@@ -113,6 +116,8 @@ int main() {
 
 	/*****************************************************/
 	/* for func2 */
+
+
 	cout << "Func2:" << endl;
 	string string1 = "kceacruanmpedle sluastethev"; // 28 characters total
 	func2(string1,28);
@@ -121,6 +126,8 @@ int main() {
 
 	/*****************************************************/
 	/* for func3 */
+
+
 	cout << "Func3:" << endl;
 	string string2 = "speliknuweorrubs tergudeunfe cestmanlbowctoshac";
 	func3(string2,47);
@@ -128,6 +135,8 @@ int main() {
 
 	/*****************************************************/
 	/* for func4 */
+
+
 	int f4arr1[6] = {17, 10, 5, 20, 18, 2};
 	int f4arr2[8] = {7, 21, 9, 6, 2, 39, 3, 25};
 	int f4arr3[4] = {-2,1,7,2};
@@ -142,6 +151,8 @@ int main() {
 
 	/*****************************************************/
 	/* for func6 */
+
+
 	cout << "Func6:" << endl;
 	string string6= "leztiwrqekrktfmwrbfhyljmuekpvonitapsxp";
 	int f6arr1[10] = {17,4,32,12,8,6,14,24,21,11};
@@ -149,6 +160,7 @@ int main() {
 	int f6arr3[4] = {15,19,32,4};
 	int f6arr4[5] ={35,20,27,24,6};
 	/**/
+
 	func6(f6arr1,7,10);
 	for (int i = 0; i < 10; i++) {
 		cout << string6[f6arr1[i]];
@@ -173,6 +185,7 @@ int main() {
 
 	/*****************************************************/
 	/* for func8 */
+
 	cout << "Func8:" << endl;
 	string s6 = "xezuhnbl_uiplypdhqlb";
 	int len = 20;
@@ -182,6 +195,7 @@ int main() {
 
 	/*************************************************/
 	/* for func11: */
+
 	cout << "Func11:" << endl;
 	char mat[5][5] = {{'d','k','e','l','p'},{'a','y','a','m','r'},{'a','i','r','k','f'},{'s','e','w','o','z'},{'r','e','c','u','x'}};
 	int xcoord[6] = {3,1,2,2,0,4};
@@ -191,6 +205,7 @@ int main() {
 
 	/*****************************************************/
 	/* for func12 */
+
 	cout << "Func12:" << endl;
 	string s11 = "mboehdkuxkwpmnfzicosyfmeuqlaitcvwdgn";
 	len = 36;
@@ -199,6 +214,7 @@ int main() {
 
 	/*****************************************************/
 	/* for func14 */
+
 	cout << "Func 14" << endl;
 	string s14 = "ululldddrdrdu";
 	matx = 4;
@@ -209,6 +225,7 @@ int main() {
 	cout << endl << endl;
 	/******************************************************/
 	/* for func15 */
+
 	cout << "Func15" << endl;
 	int exarr[8] = {8,3,9,2,6,4,20,8};
 	int eyarr[8] = {2,17,3,6,10,11,9,14};
@@ -233,6 +250,7 @@ int main() {
 /*************EXTRA CREDIT ****************/
 	/*****************************************************/
 	/* for func5 */
+	/*
 	string string5 = "vapkfslifbhnoueweoihsakbix";
 	int f5arr1[14] = {57,16, 46, 41,75,31,64,21,18,13,66,68,81,10};
 	int f5arr2[20] = {22,66,67,85,90,92,70,81,42,79,32,27,99,25,49,74,68,12,55,94};
@@ -244,13 +262,16 @@ int main() {
 	cout << string5[func5(f5arr1,48,14)] << string5[ func5(f5arr2,24,20) ]<<string5[func5(f5arr3,80,17) ] << string5 [func5(f5arr4,39,13) ] << string5 [func5(f5arr5,36,29) ] << string5 [func5(f5arr6,27,15) ]<< endl;
 	/*****************************************************/
 	/* for func7 */
+	/*
 	cout << "Func7:" << endl;
 	string s7 = "skldhbeoieldoodwac hkq cocu iaoe crhpogusyiahhifcet";
 	int f7arr[27] = {25,45,48,12,10,16,50,9,32,17,19,36,27,33,30,24,20,28,7,6,18,14,37,39,38,42,44};
 	func7(s7, f7arr, 27, 18,2,false);  /*  won't decode */
+	/*
 	func7(s7,f7arr,27,12,25,true);  /* will decode */
 	/*****************************************************/
 	/* for func9 */
+	/*
 	cout << "Func9:" << endl;
 	string s9 = "slckfoiold,eryt coteidkfzlvkaljwoeihy dnivgphweugaltzsdxls,gfxnbcm wakrm qblanuaksdhzlkjets, anuakd shojqhwtis uzcdoalbicsoiabasboihs";
 	int f9arr1[30] = {2,7,9,10,15,24,36,37,42, 44,51,57,66,68,70,74,76,80,88, 89,92,94,98,101,102,113, 115, 120, 122, 124};
@@ -262,6 +283,7 @@ int main() {
 
 	/*****************************************************/
 	/* for func10 */
+	/*
 	cout << "Func10:" << endl;
 	string str10 = "alettioe twhaaabosi hkcxl";
 	int f10arr[23] = {22,11,13,22,5,13,8,3,3,11,7,14,3,19,11,5,1,3,12,9,4,2,22};
@@ -269,6 +291,7 @@ int main() {
 
 	/*****************************************************/
 	/* for func13 */
+	/*
 	cout << "Func13" << endl;
 	string str12 = "gboehdpixkwpangzicjsygmeaqlaltmvwdgeabndckswoshbk";
 	len = 49;
@@ -312,6 +335,9 @@ int main() {
 	/*****************************************************/
 void func1(const string s, const int ct) {
 /* write function definition here */
+	for (int i = 0; i < ct; i++) {
+		cout << s;
+	}
 
 }
 
@@ -328,9 +354,16 @@ void func1(const string s, const int ct) {
 	 * Point: I want to make sure you can loop through a string and that you
 	 * know how to use a while loop
        */
+
 void func2(const string s, const int len) {
-/* write function definition here */
+	int i = 1;
+
+	while (i < len) {
+		cout << s[i];
+		i += 2;
+	}
 }
+
 
 	/*****************************************************
 	func3: (2 pts)
@@ -346,8 +379,11 @@ void func2(const string s, const int len) {
 	 * Point: I want to make sure you know how to use a for loop and how to
        * write a function’s header.
 	 */
+
 void func3(const string s, const int len) {
-/* write function definition here */
+	for (int i = len - 1; i >= 0; i -= 2) {
+		cout << s[i];
+	}
 }
 
 
@@ -365,8 +401,14 @@ void func3(const string s, const int len) {
 	 * Point: I want to make sure you know how to traverse an array, and sum
 	 * numbers in an array, and return a value.
 	 */
+
 int func4(const int arr[], const int len) {
-/* write function definition here */
+
+	int s = 0;
+	for (int i = 0; i < len; i++) {
+		s+=arr[i];
+	}
+	return s/len;
 
 }
 
@@ -392,8 +434,17 @@ int func4(const int arr[], const int len) {
 	 * Point: To make sure you can find (and update) the smallest value, and
         * can swap
 	 */
+
 void func6(int arr[], const int ind, const int len) {
-/* write function definition here */
+	int min = 0;
+	for (int i = 1; i < len; i++) {
+		if (arr[i] < arr[min]) {
+			min = i;
+		}
+	}
+	int temp = arr[ind];
+	arr[ind] = arr[min];
+	arr[min] = temp;
 
 }
 
@@ -420,8 +471,20 @@ void func6(int arr[], const int ind, const int len) {
 	 * The function should print out the letter in the string at that index.
 	 * Point: number manipulation
 	 */
+
+
 void func8(const string s, const int len, const int arr[], const int len2) {
-/* write function definition here */
+	for (int i = 0; i < len2; i++) {
+		int number = arr[i];
+		int sum = 0;
+		number = abs(number);
+		while (number > 0) {
+			sum += number % 10;
+			number /= 10;
+		}
+		int index = sum % len;
+		cout << s[index] << endl;
+	}
 }
 
 /*************************************************/
@@ -436,8 +499,17 @@ void func8(const string s, const int len, const int arr[], const int len2) {
 	  *	 print the matrix at the first x and first y value, then the matrix at the second x
 	  *	 and second y value, etc., for all values in the x and y array)
 	 */
+
 void func11(char mat[5][5], const int xarr[], const int yarr[], const int len) {
-/* write function definition here */
+	for (int i = 0; i <len; i++){
+		int x = xarr[i];
+		int y = yarr[i];
+
+
+		if (x >= 0 && x < 5 && y >= 0 && y < 5) {
+			printf("%c\n", mat[x][y]);
+		}
+	}
 
 }
 
@@ -457,9 +529,25 @@ void func11(char mat[5][5], const int xarr[], const int yarr[], const int len) {
 	 * Point: creating and accessing a matrix
 	 *
 	 * */
-void func12(const string s7, const int len, const int msize) {
-/* write function definition here */
 
+void func12(const string s7, const int len, const int msize) {
+	char mat[msize][msize];
+	int index = 0;
+
+	for (int i = 0; i < msize; i++) {
+		for (int j = 0; j < msize; j++) {
+			if (index < len) {
+				mat[i][j] = s7[index];
+				index++;
+			} else {
+				mat[i][j] = ' ';
+			}
+		}
+	}
+
+	for (int i = 0; i < msize; i++) {
+		printf("%c\n", mat[i][i]);
+	}
 }
 
 
@@ -503,9 +591,34 @@ void func12(const string s7, const int len, const int msize) {
 	 * moved to should be printed out and matx or maty should be updated.
 	 */
 
+
 void func14(const char d) {
-/* write code here
+	if (d == 'u') {
+		if (matx > 0) {
+			matx--;
+			printf("%c\n", globalmat[matx][maty]);
+		}
+	}
+	else if (d == 'd') {
+		if (matx < matsize - 1) {
+			matx++;
+			printf("%c\n", globalmat[matx][maty]);
+		}
+	}
+	else if (d=='l') {
+		if (maty > 0) {
+			maty--;
+			printf("%c\n", globalmat[matx][maty]);
+		}
+	}
+	else if (d == 'r') {
+		if (maty < matsize - 1) {
+			maty++;
+			printf("%c\n", globalmat[matx][maty]);
+		}
+	}
 }
+
 /*******************************************************/
 /* func15 (3 pts)
  * This function should be pretty straightforward.  This function also uses the global variables
@@ -519,8 +632,13 @@ void func14(const char d) {
  * That's it.
  * Heads up.  The result actually is a word.  Look it up!  Your vocabulary word of the day!
 */
+
+
 bool func15() {
-/* write code here */
+	if (matx==endx&&maty==endy) {
+		return true;
+	}
+	return false;
 }
 
 
@@ -538,8 +656,9 @@ func5: (1 pts)
 *
 * Point: To make sure you understand how to update values in a loop
 */
+/*
 int func5(const int arr[], const int val, const int len) {
-	/* write function definition here */
+
 }
 
 /*****************************************************
@@ -570,8 +689,9 @@ func7:  (2 pts)
 *
 * Point: To emphasize the number of steps needed in inserting values into an array...
 */
+/*
 void func7(const string s, int arr[], const int len, const int i1, const int i2,const bool do_pr){
-	/* write function definition here */
+
 }
        /***************************************************
 	  func9: (3 pts)
@@ -600,8 +720,9 @@ void func7(const string s, int arr[], const int len, const int i1, const int i2,
 	 * the char at index1 is a, the char at index2 is s, etc. so the output would be:
 	 * alligattorriw (yeah, not a word, but  you get the idea...)
 	 */
+/*
 void func9(const string s9, const int arr1[],const int arr2[], const int len1, const int len2){
-/* write function definition here */
+
 
 }
 
@@ -626,8 +747,9 @@ void func9(const string s9, const int arr1[],const int arr2[], const int len1, c
 	 * corresponding character in the input string,
        *  Point:  array manipulation, fun challenge!
 	 */
+/*
 void func10(const string str10,const int arr[], const int len) {
-/* write function definition here */
+
 
 }
 /***************************************************
@@ -645,8 +767,9 @@ void func10(const string str10,const int arr[], const int len) {
 	 * Top right corner to bottom left corner
 	 * Point: creating and accessing a matrix
 	 */
-
+/*
 void func13(const string s, const int len, const int msize){
-	/* write function definition here */
+
 
 }
+*/
